@@ -1,0 +1,85 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: rgb(243, 204, 191);
+}
+
+h1{
+    color: aquamarine;
+    text-align: center;
+}
+p{
+    color: aqua;
+    text-align: center;
+}
+
+.formconainer{
+    background-color: rgb(243, 204, 191);
+    border-radius:10px;
+    width: 50%;
+    height: 90vh;
+    margin: auto;
+    padding: 15px;
+    box-shadow: 12px, 12px, 2px, 1px rgb(132, 115, 90);
+}
+
+.formgroup{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+
+.formgroup label{
+    font-weight: bold
+    padding-bottom: 4px;
+}
+
+.formgroup input{
+    font-size: 18px;
+    border-radius: 6px;
+}
+
+.aviso{
+    color: red;
+    font-size: 10px;
+    padding-top: 2px;
+    display:none;
+}
+
+input:invalid+ .aviso{
+    display: block;
+}
+
+
+input :invalid{
+    border:2px solid red;
+    
+}
+input:valid{
+    border:2px solid rgb(132, 115, 90);
+}
+
+legend{
+    font-weight: bold;
+    padding: 0px 4px;
+}
+fieldset{
+    margin: 10px 0px;
+}
+
+. buttongroup{
+    display:flex;
+    justify-content: space-around;
+}
+
+.buttom{
+    background-color: chocolate;
+    color: #000;
+    border :none;
+    padding: 12px 220px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 40%;
+}
+
